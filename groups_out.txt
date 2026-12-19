@@ -1,0 +1,4 @@
+Group ID: 1
+Group Name: Friends
+Number of Contacts: 0
+
